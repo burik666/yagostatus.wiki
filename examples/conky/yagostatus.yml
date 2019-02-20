@@ -1,0 +1,17 @@
+widgets:
+
+  - widget: wrapper
+    command: /usr/bin/conky -c /home/burik/.config/i3/conky.conf 
+    events:
+        - button: 1
+          name: cpu
+          command: xterm htop
+
+  - widget: clock
+    format: Jan _2 Mon 15:04:05 # https://golang.org/pkg/time/#Time.Format
+    template: >
+        {
+            "color": "#ffffff",
+            "separator": true,
+            "separator_block_width": 20
+        }
